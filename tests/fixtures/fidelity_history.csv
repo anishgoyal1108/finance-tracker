@@ -1,0 +1,19 @@
+
+
+
+Run Date,Account,Account Number,Action,Symbol,Description,Type,Quantity,Price ($),Commission ($),Fees ($),Accrued Interest ($),Amount ($),Cash Balance ($),Settlement Date
+10/24/2026,ROTH IRA,200006666, YOU BOUGHT EXAMPLE INDEX FUND (TSTFX) (Cash),TSTFX,EXAMPLE INDEX FUND,Cash,5,100.62,,,,-503.10,Processing,10/25/2026
+10/20/2026,ROTH IRA,200006666, CONTRIBUTION CURRENT YEAR (Cash),,No Description,Cash,0.000,,,,,503.10,,
+10/15/2026,ROTH IRA,200006666, DIVIDEND RECEIVED EXAMPLE INDEX FUND (TSTFX) (Cash),TSTFX,EXAMPLE INDEX FUND,Cash,0.000,,,,,12.34,,
+10/15/2026,ROTH IRA,200006666, REINVESTMENT EXAMPLE INDEX FUND (TSTFX) (Cash),TSTFX,EXAMPLE INDEX FUND,Cash,0.123,100.33,,,,-12.34,,
+10/01/2026,ROTH IRA,200006666, EXCESS CONTRIBUTION REMOVAL (Cash),,No Description,Cash,0.000,,,,,-41.29,,
+03/10/2026,ROTH IRA,200006666, CONTRIBUTION PRIOR YEAR (Cash),,No Description,Cash,0.000,,,,,"1,346.27",,
+09/30/2026,Individual,Z00005555, ELECTRONIC FUNDS TRANSFER RECEIVED REF 1234567890 (Cash),,No Description,Cash,0.000,,,,,318.52,,
+09/28/2026,Individual,Z00005555, CONTRIBUTION (Cash),,No Description,Cash,0.000,,,,,146.75,,
+09/25/2026,Individual,Z00005555, YOU SOLD EXAMPLE HOLDINGS INC COM (TSTS) (Margin),TSTS,EXAMPLE HOLDINGS INC COM,Margin,-2,51.86,,0.01,,103.71,,09/26/2026
+09/20/2026,Individual,Z00005555, JOURNALED SHARES MEMO 9876543210,TSTS,EXAMPLE HOLDINGS INC COM,Cash,1,,,,,0.00,,
+
+
+"The data and information in this spreadsheet is provided to you solely for your use and is not for distribution. Synthetic test data."
+
+"Date downloaded 10/26/2026 4:05 PM"

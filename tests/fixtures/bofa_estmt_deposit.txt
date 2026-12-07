@@ -1,0 +1,23 @@
+                                                                         Bank of America
+P.O. Box 00000
+Sampletown, ZZ 00000-0000                                                Customer service information
+                                                                         1.800.000.0000
+   ALEX EXAMPLE
+   100 SAMPLE ROAD
+   SPRINGFIELD ZZ 99999-0001
+
+Your Adv Plus Banking
+for December 11, 2030 to January 10, 2031                    Account number: 0000 1111 1111
+
+Account summary
+Beginning balance on December 11, 2030                              $1,206.59
+Deposits and other additions                                         2,287.13
+Withdrawals and other subtractions                                  -1,045.67
+Checks                                                                  -0.00
+Service fees                                                            -0.00
+Ending balance on January 10, 2031                                  $2,448.05
+
+Deposits and other additions
+Date        Description                                                Amount
+12/15/30    ACME PAYROLL DES:PAYROLL ID:0000000000 INDN:ALEX EXAMPLE   2,287.13
+Total deposits and other additions                                  $2,287.13

@@ -1,0 +1,123 @@
+                                                                                                     Customer Service Information:
+                                                                                                     www.bankofamerica.com
+                                                                                                     1.800.000.0000
+                                                                                                     Mail billing inquiries to:
+P.O. BOX 00000
+                                                                                                     Bank of America
+SAMPLETOWN, ZZ 00000
+                                                                                                     P.O. Box 00000
+                                                                                                     Sampletown ZZ 00000-0000
+                                                                                                     Mail payments to:
+                                                                                                     Bank of America
+                                                                                                     P.O. Box 00001
+                                                                                                     Sampletown ZZ 00001-0001
+
+   ALEX EXAMPLE
+   100 SAMPLE ROAD
+   SPRINGFIELD ZZ 99999-0001
+
+
+                                                                                                                 Visa Signature
+                                                                                                    Account# 4000 1234 5678 3333
+                                                                                                    December 11 - January 10, 2031
+
+
+
+
+Account Summary/Payment Information                      New Balance Total                                 $402.47
+                                                         Current Payment Due                                $26.47
+Previous Balance                         $1,250.00
+                                                         Total Minimum Payment Due                          $26.47
+Payments and Other Credits              -$1,288.17
+                                                         Payment Due Date                               02/07/2031
+Purchases and Adjustments                  $436.83
+
+Fees Charged                                 $0.60
+Interest Charged                             $3.21
+
+
+New Balance Total                        Late Payment Warning: If we do not receive your Total Minimum
+                                           $402.47
+                                                         Payment by the date listed above, you may have to pay a late fee.
+Total Credit Line                        $4,850.00       $38.75 and your APRs may be increased up to the Penalty APR of 29.99%.
+Total Credit Available                   $4,447.53       Total Minimum Payment Warning: If you make only the Total Minimum
+Cash Credit Line                         $1,455.00       Payment each period, you will pay more in interest and it will take
+Portion of Credit Available                              you longer to pay off your balance.
+for Cash                                 $1,455.00
+Statement Closing Date                  01/10/2031
+Days in Billing Cycle                           31
+
+
+                  BANK OF AMERICA                    Account Number:     4000 1234 5678 3333
+                  P.O. BOX 00001
+                  SAMPLETOWN ZZ 00001-0001           Payment Due Date                02/07/2031
+                                                     New Balance Total                  $402.47
+                                                     Total Minimum Payment Due           $26.47
+
+           ALEX EXAMPLE                              Enter payment amount            $
+           100 SAMPLE ROAD
+           SPRINGFIELD ZZ 99999-0001
+
+ALEX EXAMPLE                         ! Account # 4000 1234 5678 3333 ! December 11 - January 10, 2031
+
+Transactions
+Transaction    Posting                                                  Reference    Account
+Date           Date      Description                                    Number       Number         Amount        Total
+
+                        Payments and Other Credits
+12/15          12/15     PAYMENT FROM CHK 1111 CONF#ab12cd34e           5555         3333        -1,250.00
+12/27          12/28     SAMPLE STORE REFUND     SPRINGFIELD ZZ         6666         3333           -38.17
+                            TOTAL PAYMENTS AND OTHER CREDITS FOR THIS PERIOD                                    -$1,288.17
+
+
+                        Purchases and Adjustments
+12/09          12/12     SAMPLE GROCERY          SPRINGFIELD ZZ         1212         3333            52.83
+12/20          12/21     EXAMPLE AIRLINE 0123456789012 SPRINGFIELD ZZ   2323         3333           317.46
+                         SAMPLE/A 12/28 AAA/BBB ONEWAY
+01/05          01/06     FOREIGN SHOP 4000 1234 5678 9012 PARIS         3434         4444            19.87
+                         18.37 EUR
+01/08          01/09     EXAMPLEAI* SUB 1234567890123456                4545         3333            46.67
+                             TOTAL PURCHASES AND ADJUSTMENTS FOR THIS PERIOD                                       $436.83
+
+
+                        Fees
+01/06          01/06     FOREIGN TRANSACTION FEE                        5656         4444             0.60
+                            TOTAL FEES FOR THIS PERIOD                                                               $0.60
+
+
+                        Interest Charged
+01/10          01/10     INTEREST CHARGED ON PURCHASES                                                3.21
+01/10          01/10     INTEREST CHARGED ON BALANCE TRANSFERS                                        0.00
+01/10          01/10     INTEREST CHARGED ON DIR DEP&CHK CASHADV                                      0.00
+01/10          01/10     INTEREST CHARGED ON BANK CASH ADVANCES                                       0.00
+                            TOTAL INTEREST CHARGED FOR THIS PERIOD                                                   $3.21
+
+
+
+                                              2031 Totals Year-to-Date
+
+                           Total fees charged in 2031                         $0.60
+
+                           Total interest charged in 2031                     $3.21
+
+Interest Charge Calculation
+Your Annual Percentage Rate (APR) is the annual interest rate on your account.
+
+Type of               Annual        Promotional    Promotional    Promotional    Balance         Interest
+Balance               Percentage    Transaction    Offer ID       Rate End       Subject to      Charged by
+                      Rate          Type                          Date           Interest Rate   Transaction
+
+Purchases             23.24% V                                                   $162.63         $3.21
+
+    Promotional APR   0.00%         PUR, WT        PR01-23456     06/10/2031     $87.36          $0.00
+
+Balance Transfers     23.24% V                                                   $0.00           $0.00
+
+Bank Cash Advances    29.99% V                                                   $0.00           $0.00
+
+                                                                                                         Page 3 of 4
+
+Your Rewards Summary
+             1.23     Base Cash Back Earned
+             2.34     Category Bonus Earned
+            12.34     Total Cash Back Available

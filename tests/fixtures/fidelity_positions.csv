@@ -1,0 +1,17 @@
+Account Number,Account Name,Symbol,Description,Quantity,Last Price,Last Price Change,Current Value,Today's Gain/Loss Dollar,Today's Gain/Loss Percent,Total Gain/Loss Dollar,Total Gain/Loss Percent,Percent Of Account,Cost Basis Total,Average Cost Basis,Type
+Z00005555,Individual,SPAXX**,HELD IN MONEY MARKET,,,,"$1,250.50",,,,,38.96%,,,Cash,
+Z00005555,Individual,TSTFX,EXAMPLE INDEX FUND,10.5,$101.36,+$0.86,$1064.28,+$9.03,+0.86%,+$60.81,+6.06%,33.16%,$1003.47,$95.57,Cash,
+Z00005555,Individual,TSTS,EXAMPLE HOLDINGS INC COM,5,$52.83,-$0.47,$264.15,-$2.35,-0.88%,+$57.80,+28.01%,8.23%,$206.35,$41.27,Cash,
+Z00005555,Individual,TSTS,EXAMPLE HOLDINGS INC COM,3,$52.83,-$0.47,$158.49,-$1.41,-0.88%,+$26.55,+20.12%,4.94%,$131.94,$43.98,Margin,
+Z00005555,Individual,TSTE,EXAMPLE TOTAL MARKET ETF,2,$213.58,+$1.87,$427.16,+$3.74,+0.88%,--,--,13.31%,--,--,Cash,
+Z00005555,Individual,Pending Activity,,,,,$44.83,,,,,,,,,
+200006666,ROTH IRA,SPAXX**,HELD IN MONEY MARKET,437.86,$1.00,,$437.86,,,,,5.11%,,,Cash,
+200006666,ROTH IRA,TSTFX,EXAMPLE INDEX FUND,22,$101.36,+$0.86,$2229.92,+$18.92,+0.86%,+$323.69,+16.98%,26.01%,$1906.23,$86.65,Cash,
+200006666,ROTH IRA,000000AA0,EXAMPLE TREAS BILL ZERO CPN 0.00000% 01/15/2027,6000,$99.875,+$0.01,$5992.50,+$0.60,+0.01%,+$55.67,+0.94%,69.89%,$5936.83,$0.99,Cash,
+200006666,ROTH IRA,Pending Activity,,,,,-$86.47,,,,,,,,,
+
+"The data and information in this spreadsheet is provided to you solely for your use and is not for distribution. The spreadsheet is provided for informational purposes only, and is not intended to provide advice. Synthetic test data."
+
+"Brokerage services are provided by an example broker-dealer. Synthetic test data."
+
+"Date downloaded Oct-26-2026 4:05 p.m ET"

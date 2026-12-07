@@ -1,0 +1,81 @@
+                                                                                                    Page 1 of 3
+
+
+
+Account number ending
+3333        Here's how you used your credit card in 2030
+Account information
+                                   Prepared for:
+                                   ALEX EXAMPLE
+
+                                   2030 year-end summary of credit card transactions
+                                   This summary gives you a look at how you used your credit card ending in 3333
+                                   between January 1, 2030, and December 31, 2030.
+
+                                   Account overview
+                                   Total spent               Total interest
+                                   $1,026.22                 Thanks to your payments you paid no interest
+                                                                                    on your account.
+
+                                   2030 Summary of transactions
+                                       $337.40     $546.25        $142.57
+                                     Merchandise   Travel and     Services
+                                                   Transportation
+                                                                                                    Page 2 of 3
+ Monthly spending for 2030
+   JAN      FEB      MAR      APR      MAY      JUN      JUL      AUG      SEP      OCT      NOV      DEC
+   117.43   76.81    38.71    104.45   379.80   166.45   142.57   0.00     0.00     0.00     0.00     0.00
+
+ 2030 Summary by quarter
+                    Merchandise   Travel and Transportation   Services     Total
+ JANUARY            $117.43       $0.00                       $0.00        $117.43
+ FEBRUARY           $76.81        $0.00                       $0.00        $76.81
+ MARCH              $38.71        $0.00                       $0.00        $38.71
+ Quarterly total    $232.95       $0.00                       $0.00        $232.95
+ Annual total       $337.40       $546.25                     $142.57
+                                                                           Total $1,026.22
+
+ Reviewing your spending
+ Here is a list of all your transactions between January 1, 2030 and December 31, 2030.
+
+             Merchandise $337.40
+             Clothing $232.95
+
+             Date        Description                    Location             Amount
+             12/30/29    SAMPLE OUTFITTERS 0042         SPRINGFIELD, ZZ      117.43
+             02/14/30    SAMPLE OUTFITTERS 0042         SPRINGFIELD, ZZ       99.88
+             02/20/30    SAMPLE OUTFITTERS 0042         SPRINGFIELD, ZZ       23.07CR
+             03/01/30    EXAMPLE SHOES 1234567890123    SPRINGFIELD, ZZ       38.71
+                                                                                         $232.95
+             Department Stores $104.45
+
+             Date        Description                    Location             Amount
+             04/02/30    SAMPLE DEPT STORE              SPRINGFIELD, ZZ       63.18
+                                                                                Page, continued
+
+ Footnote: transactions are listed by the date they were made.
+                                                                                                    Page 3 of 3
+             Continued
+             Date        Description                    Location             Amount
+             04/09/30    SAMPLE DEPT STORE              SPRINGFIELD, ZZ       41.27
+                                                                                         $104.45
+ See the categories of            Travel and Transportation $546.25
+ travel spending below            Airlines $379.80
+
+                                  Date        Description          Location           Amount
+                                  05/10/30    EXAMPLE AIR 0123456  SAMPLETOWN, ZZ     379.80
+                                                                                         $379.80
+                                  Hotels $166.45
+
+                                  Date        Description          Location           Amount
+                                  06/01/30    SAMPLE INN           SPRINGFIELD, ZZ    213.64
+                                  06/03/30    SAMPLE INN           SPRINGFIELD, ZZ     47.19CR
+                                                                                         $166.45
+             Services $142.57
+             Laundry $142.57
+
+             Date        Description                    Location             Amount
+             07/07/30    SAMPLE CLEANERS                SPRINGFIELD, ZZ      142.57
+                                                                                         $142.57
+
+ Bank of America and the Bank of America logo are trademarks of the sample bank.

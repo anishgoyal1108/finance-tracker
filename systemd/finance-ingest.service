@@ -1,0 +1,15 @@
+[Unit]
+Description=Finance ingest: statements/exports in ~/Downloads -> the ledger (active host) or the store inbox (standby) (read-only toward money)
+# with several machines: the elected one imports, a standby forwards to the store's inbox/
+# PathChanged may start it often while Downloads churns; each run exits fast when nothing matches
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+# the host gate, when one is set, is checked inside `finance` (fails closed); waits for downloads to settle
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -B %h/.local/bin/finance ingest --watch
+Nice=10
+UMask=0077
+LimitCORE=0
+TimeoutStartSec=15min

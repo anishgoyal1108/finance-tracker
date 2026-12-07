@@ -1,0 +1,16 @@
+[Unit]
+Description=Finance daily: SimpleFIN pull, sweep ~/Downloads, categorize, render the notes + alerts (read-only toward money)
+After=network-online.target
+
+[Service]
+Type=oneshot
+# `finance` is a symlink to finance.py; it reads VAULT and the other settings from ~/.config/finance/env.
+# With several machines (FINANCE_HOST_GATE) install this on each one: the gate is checked inside
+# `finance` and fails closed, a standby only forwards downloads to the store inbox, and every
+# machine exits 0 until the store has synced there.
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -B %h/.local/bin/finance daily
+Nice=10
+UMask=0077
+LimitCORE=0
+TimeoutStartSec=15min

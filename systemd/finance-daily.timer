@@ -1,0 +1,10 @@
+[Unit]
+Description=Finance daily at 06:00 and 18:00 (catches up after sleep/shutdown)
+
+[Timer]
+OnCalendar=*-*-* 06,18:00:00
+Persistent=true
+RandomizedDelaySec=2m
+
+[Install]
+WantedBy=timers.target

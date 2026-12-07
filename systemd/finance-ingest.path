@@ -1,0 +1,12 @@
+[Unit]
+Description=Watch ~/Downloads for bank/brokerage exports -> finance-ingest (read-only finance tracker)
+
+[Path]
+# PathChanged (not PathExistsGlob): fires once per change and can't loop while a download is
+# still a placeholder, on an inactive host, or for a file ingest leaves alone. finance-daily
+# sweeps the same globs twice a day to catch anything missed.
+PathChanged=%h/Downloads
+Unit=finance-ingest.service
+
+[Install]
+WantedBy=paths.target

@@ -1,0 +1,42 @@
+# budget.toml: your own policy. The tool measures the ledger against it and never decides for you.
+# Copy to <vault>/Finance/_store/budget.toml and edit. All figures are invented, in dollars.
+# Full key list: docs/reference.md.
+version = 1
+policy_note = "My order: floor, card in full, emergency fund, Roth IRA. Tracking, not advice."
+
+[policy]
+checking_account = "checking"
+checking_floor = 1000             # alert when checking drops below this
+card_account = "card"
+card_utilization_max = 0.30
+card_autopay = "full"             # none | minimum | full
+splurge_threshold = 150           # a single discretionary charge above this is flagged
+discretionary = ["Dining out", "Subscriptions", "Household"]
+stale_days = 10                   # alert when an account has no data for this long
+
+[reserves.emergency]
+account = "savings"
+target = 6000
+
+[budget.monthly]
+"Groceries" = 320
+"Dining out" = 120
+"Subscriptions" = 40
+"Household" = 100
+
+[[income]]
+id = "paycheck"
+label = "Paycheck"
+account = "checking"
+rule = "paycheck"                 # the [[rule]] id in rules.toml
+monthly = 2300                    # what you expect; the capacity table starts from it
+day = 5                           # expected by this day of the month...
+grace_days = 3                    # ...plus this many days, then an alert
+tax_class = "w2"
+
+[contrib.2031]
+roth_ira = 7000                   # this year's target
+roth_deadline = 2032-04-15
+
+# Estimated taxes are only computed for years that have a [tax.<year>] table, and only make
+# sense with self-employment income. See docs/reference.md ("Tax scope") before adding one.

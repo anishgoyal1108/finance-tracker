@@ -1,0 +1,161 @@
+# rules.toml: your accounts and how transactions are categorised.
+# Copy to <vault>/Finance/_store/rules.toml and edit. Everything here is made up: the last-4s
+# match the synthetic files in tests/fixtures/, so you can try the tool before using your own.
+# Full key list: docs/reference.md.
+version = 1
+
+# ---- accounts: the key in [accounts.<key>] is the name used everywhere else
+[accounts.checking]
+label = "Example checking"
+institution = "bofa"
+kind = "checking"
+owner = "self"                    # self | commingled | unknown
+last4 = "1111"
+csv_name = "^Checking account"    # which Bank of America CSV export belongs to this account (file name regex)
+
+[accounts.savings]
+label = "Example savings"
+institution = "bofa"
+kind = "savings"
+owner = "self"
+last4 = "2222"
+csv_name = "^Savings account"
+
+[accounts.card]
+label = "Example card"
+institution = "bofa"
+kind = "credit"
+owner = "self"
+last4 = "3333"
+aliases = ["4444"]                # the number before the card was replaced
+credit_line = 3000                # dollars
+
+[accounts.broker]
+label = "Example brokerage"
+institution = "fidelity"
+kind = "brokerage"
+owner = "self"
+last4 = "5555"
+investment = true
+# simplefin = ["ACT-..."]         # ids printed by `finance simplefin accounts`
+
+[accounts.roth]
+label = "Example Roth IRA"
+institution = "fidelity"
+kind = "ira-roth"
+owner = "self"
+last4 = "6666"
+investment = true
+
+# ---- rules: the first [[rule]] whose regex matches the description wins, so order matters
+[[rule]]
+id = "card-payment-bank"
+match = 'payment to CRD (3333|4444)'
+kind = "transfer"
+category = "Internal transfer"
+merchant = "Card payment"
+tags = ["internal"]
+
+[[rule]]
+id = "card-payment-card"
+match = 'PAYMENT FROM (CHK|SAV)'
+account = ["card"]
+kind = "transfer"
+category = "Internal transfer"
+merchant = "Card payment"
+tags = ["internal"]
+
+[[rule]]
+id = "bank-transfer"
+match = 'transfer (to|from) (SAV 2222|CHK 1111)'
+kind = "transfer"
+category = "Internal transfer"
+merchant = "Bank transfer"
+tags = ["internal"]
+
+[[rule]]
+id = "paycheck"
+match = 'ACME PAYROLL'
+sign = "in"
+kind = "income"
+category = "Wages"
+merchant = "Acme"
+tax_class = "w2"
+
+[[rule]]
+id = "interest-earned"
+match = '^Interest Earned'
+kind = "interest"
+category = "Interest earned"
+merchant = "Interest"
+tax_class = "interest"
+
+[[rule]]
+id = "groceries"
+match = 'SAMPLE GROCERY|GROCERY'
+kind = "spend"
+category = "Groceries"
+merchant = "Grocery store"
+
+[[rule]]
+id = "dining"
+match = 'TACO PLACE|PIZZA'
+kind = "spend"
+category = "Dining out"
+merchant = "Taco Place"
+
+[[rule]]
+id = "streaming"
+match = 'STREAMCO'
+kind = "spend"
+category = "Subscriptions"
+merchant = "StreamCo"
+recurring = "monthly"
+
+[[rule]]
+id = "store"
+match = 'SAMPLE STORE'
+category = "Household"            # no kind: spend or refund by the sign of the amount
+merchant = "Sample Store"
+
+# ---- brokerage cash rows: buying, selling and funding are not spending
+[[rule]]
+id = "broker-trade"
+match = '^(YOU BOUGHT|YOU SOLD|REINVESTMENT)'
+account = ["broker", "roth"]
+kind = "transfer"
+category = "Investment activity"
+merchant = "Trade"
+
+[[rule]]
+id = "broker-dividend"
+match = '^DIVIDEND RECEIVED'
+account = ["broker", "roth"]
+kind = "income"
+category = "Dividends"
+merchant = "Dividend"
+tax_class = "dividend"
+
+[[rule]]
+id = "broker-funding"
+match = '^(CONTRIBUTION|EXCESS CONTRIBUTION|ELECTRONIC FUNDS TRANSFER)'
+account = ["broker", "roth"]
+kind = "transfer"
+category = "Brokerage funding"
+merchant = "Brokerage funding"
+tags = ["external"]               # "internal" once the bank side has a rule too, so `finance check --transfers` pairs them
+
+# ---- one-off corrections, applied after the rules
+# [[override]]
+# account = "checking"
+# date = 2031-03-10
+# match = 'TACO PLACE'
+# set = { category = "Travel", note = "airport dinner" }
+
+# ---- Fidelity history rows that count as contributions
+[fidelity]
+contribution = [{ match = 'CONTRIBUTION', kind = "roth-ira", account = "roth" }]
+
+# ---- `finance check --privacy` looks for these in the code, next to every last4 and alias above
+[privacy]
+denylist = []                     # e.g. your name, your employer, your landlord
